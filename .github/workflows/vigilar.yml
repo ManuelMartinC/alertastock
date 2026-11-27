@@ -1,0 +1,55 @@
+name: Vigilar stock coleccionista
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Mandar solo un mensaje de prueba"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vigilar
+  cancel-in-progress: false
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Comprobar tiendas
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WHATSAPP_PHONE: ${{ secrets.WHATSAPP_PHONE }}
+          WHATSAPP_APIKEY: ${{ secrets.WHATSAPP_APIKEY }}
+          RESUMEN_SEMANAL: "0"
+          RONDAS: ${{ inputs.prueba && '1' || '2' }}
+          PAUSA_SEGUNDOS: "150"
+          PRUEBA_AVISO: ${{ inputs.prueba && '1' || '0' }}
+        run: python check.py
+
+      - name: Guardar estado (para no repetir avisos)
+        if: ${{ !inputs.prueba }}
+        run: |
+          git config user.name "vigilante"
+          git config user.email "vigilante@users.noreply.github.com"
+          git add estado.json
+          if ! git diff --cached --quiet; then
+            git commit -m "estado $(date -u +%F_%H:%M)"
+            git pull --rebase -X theirs --quiet || true
+            git push
+          fi
