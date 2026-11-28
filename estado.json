@@ -36,16 +36,16 @@
     "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.it · Xbox Series X": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.com (EE. UU.) · PS5": {
-    "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "estado": "HAY STOCK",
+    "detalle": "botón de compra/reserva · US$129.99"
   },
   "Amazon.com (EE. UU.) · Xbox Series X": {
-    "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "estado": "HAY STOCK",
+    "detalle": "botón de compra/reserva · US$129.99"
   },
   "The Game Collection (UK) · PS5": {
     "estado": "HAY STOCK",
