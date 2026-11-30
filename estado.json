@@ -9,15 +9,15 @@
   },
   "Amazon.es · PS5": {
     "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "detalle": "HTTP 503"
   },
   "Amazon.es · Xbox Series X": {
     "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "detalle": "HTTP 503"
   },
   "Amazon.fr · PS5": {
     "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "detalle": "HTTP 503"
   },
   "Amazon.fr · Xbox Series X": {
     "estado": "bloqueada",
@@ -25,27 +25,27 @@
   },
   "Amazon.de · PS5": {
     "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "detalle": "HTTP 503"
   },
   "Amazon.de · Xbox Series X": {
     "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "detalle": "HTTP 503"
   },
   "Amazon.it · PS5": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "HTTP 503"
   },
   "Amazon.it · Xbox Series X": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.com (EE. UU.) · PS5": {
-    "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "estado": "HAY STOCK",
+    "detalle": "botón de compra/reserva · US$129.99"
   },
   "Amazon.com (EE. UU.) · Xbox Series X": {
-    "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "estado": "HAY STOCK",
+    "detalle": "botón de compra/reserva · US$129.99"
   },
   "The Game Collection (UK) · PS5": {
     "estado": "HAY STOCK",
