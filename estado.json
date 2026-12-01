@@ -1,19 +1,19 @@
 {
   "GAME España · PS5": {
-    "estado": "no se sabe",
-    "detalle": "HTTP 500"
+    "estado": "sin stock",
+    "detalle": "pone 'agotado'"
   },
   "GAME España · Xbox Series X": {
-    "estado": "no se sabe",
-    "detalle": "HTTP 500"
+    "estado": "sin stock",
+    "detalle": "pone 'agotado'"
   },
   "Amazon.es · PS5": {
     "estado": "bloqueada",
     "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.es · Xbox Series X": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.fr · PS5": {
     "estado": "bloqueada",
@@ -32,8 +32,8 @@
     "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.it · PS5": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.it · Xbox Series X": {
     "estado": "bloqueada",
