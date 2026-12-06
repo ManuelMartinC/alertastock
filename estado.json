@@ -8,28 +8,28 @@
     "detalle": "pone 'agotado'"
   },
   "Amazon.es · PS5": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.es · Xbox Series X": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.fr · PS5": {
-    "estado": "sin stock",
-    "detalle": "pone 'actuellement indisponible'"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.fr · Xbox Series X": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.de · PS5": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.de · Xbox Series X": {
-    "estado": "sin stock",
-    "detalle": "pone 'derzeit nicht verfugbar'"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.it · PS5": {
     "estado": "no se sabe",
@@ -40,8 +40,8 @@
     "detalle": "la ficha ya no existe (404)"
   },
   "Amazon.com (EE. UU.) · PS5": {
-    "estado": "HAY STOCK",
-    "detalle": "botón de compra/reserva · US$129.99"
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.com (EE. UU.) · Xbox Series X": {
     "estado": "HAY STOCK",
