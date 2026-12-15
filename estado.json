@@ -32,12 +32,12 @@
     "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.it · PS5": {
-    "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
-  },
-  "Amazon.it · Xbox Series X": {
     "estado": "no se sabe",
     "detalle": "la ficha ya no existe (404)"
+  },
+  "Amazon.it · Xbox Series X": {
+    "estado": "bloqueada",
+    "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.com (EE. UU.) · PS5": {
     "estado": "bloqueada",
@@ -48,8 +48,8 @@
     "detalle": "Amazon ha pedido captcha"
   },
   "The Game Collection (UK) · PS5": {
-    "estado": "HAY STOCK",
-    "detalle": "pone 'pre-order'"
+    "estado": "sin stock",
+    "detalle": "pone 'sold out'"
   },
   "The Game Collection (UK) · Xbox Series X": {
     "estado": "sin stock",
