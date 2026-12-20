@@ -8,12 +8,12 @@
     "detalle": "pone 'agotado'"
   },
   "Amazon.es · PS5": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "HTTP 503"
   },
   "Amazon.es · Xbox Series X": {
     "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "detalle": "HTTP 503"
   },
   "Amazon.fr · PS5": {
     "estado": "bloqueada",
@@ -21,23 +21,23 @@
   },
   "Amazon.fr · Xbox Series X": {
     "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "detalle": "HTTP 503"
   },
   "Amazon.de · PS5": {
     "estado": "bloqueada",
-    "detalle": "Amazon ha pedido captcha"
+    "detalle": "HTTP 503"
   },
   "Amazon.de · Xbox Series X": {
     "estado": "bloqueada",
     "detalle": "Amazon ha pedido captcha"
   },
   "Amazon.it · PS5": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "HTTP 503"
   },
   "Amazon.it · Xbox Series X": {
-    "estado": "no se sabe",
-    "detalle": "la ficha ya no existe (404)"
+    "estado": "bloqueada",
+    "detalle": "HTTP 503"
   },
   "Amazon.com (EE. UU.) · PS5": {
     "estado": "HAY STOCK",
